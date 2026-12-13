@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Movie Clone</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_extensions">Extensions</string>
+    <string name="nav_library">Library</string>
+    <string name="action_play">Play</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_watchlist">Watchlist</string>
+    <string name="action_saved">Saved</string>
+    <string name="action_back">Navigate back</string>
+    <string name="action_close_player">Close player</string>
+    <string name="action_clear_search">Clear search</string>
+    <string name="action_add_repo">Add Repo / Extension</string>
+    <string name="action_sync_all">Sync All</string>
+    <string name="action_schema_guide">Repo Format Guide</string>
+    <string name="home_no_extensions_title">No Extensions Connected</string>
+    <string name="home_no_extensions_subtitle">Add a JSON Repository, Stremio Addon manifest, or M3U8 playlist to load live catalogs and stream videos.</string>
+    <string name="search_placeholder">Search across all active extensions…</string>
+    <string name="search_empty_title">No matching titles</string>
+    <string name="search_empty_subtitle">Try another keyword or enable more extensions in the Extensions tab.</string>
+    <string name="search_no_extensions_title">Connect an Extension to Search</string>
+    <string name="search_no_extensions_subtitle">Installed extensions power live catalog search and stream resolution.</string>
+    <string name="library_empty_title">Your Library is Empty</string>
+    <string name="library_empty_subtitle">Save movies or series from any connected extension to keep them here.</string>
+    <string name="player_skip_back">Rewind 10 seconds</string>
+    <string name="player_skip_forward">Forward 10 seconds</string>
+    <string name="player_play_pause">Toggle play or pause</string>
+    <string name="player_streams">Sources</string>
+    <string name="player_resize">Aspect</string>
+    <string name="player_retry">Retry Stream</string>
+</resources>

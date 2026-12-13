@@ -1,0 +1,6 @@
+{
+  "name": "Movie Clone",
+  "description": "A sleek cinema streaming and movie discovery Android app with curated catalogs, search, watchlist, and an interactive playback preview.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
